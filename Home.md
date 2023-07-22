@@ -1,4 +1,4 @@
-読むついでに翻訳中：https://github.com/ashiojin/patterns_ja/tree/ja
+https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.github.io/patterns/)) を読むついでに翻訳中。
 
 
 やること : 
