@@ -1,6 +1,6 @@
 https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.github.io/patterns/)) を読むついでに翻訳中。
 
-作業中の成果物: https://ashiojin.github.io/patterns/ja/
+作業中のデプロイ先: https://ashiojin.github.io/patterns/ja/
 
 やること : 
 
