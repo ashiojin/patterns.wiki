@@ -24,8 +24,9 @@ https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.gith
 
 - [ ] 全角半角周りの統一。
 
-- [ ] 訳再読＆修正
-  
+- [ ] 訳再読＆修正  
+  - [ ] 内容の理解がアヤシイ
+    - FFI 関係
   - [ ] 訳語見直し対象
     - [ ] iteration, iterate, ...
     - [ ] unsafety
