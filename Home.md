@@ -19,7 +19,7 @@ https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.gith
       元リポジトリの更新を取り込む際に注意が必要。
 
 - [x] とりあえず一通り読む＆訳す。
-  - いまいち理解しきれてないところあり(Lens と Prism の後半とか)
+  - いまいち理解しきれてないところあり(Prism のあたりとか) …Prismについてはfork元みたら大分更新されてた(9/10確認)
 
 - [ ] 目次見直し。内容からそれっぽいタイトルにする。ページ題名、リンクと表現を統一する。
 
