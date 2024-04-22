@@ -17,7 +17,7 @@ https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.gith
   - `mdbook build -d po`
     - `po/xgettext/messages.po` が生成される。出力先を `po/messages.po` にしたいがよくわからんので放置中・・・
 - messages.pot を更新後、po/ja.po にマージする。
-  - `msgmerge --update po/xx.po po/xgettext/messages.pot`
+  - `msgmerge --update po/ja.po po/xgettext/messages.pot`
 
 （以下2024/4/22以前の記載）
 
