@@ -4,6 +4,16 @@ https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.gith
 
 やること : 
 
+- [ ] fork元の更新に追いつく
+  - [ ] ja を fork元/main に rebase 、または ja に fork元/main を merge
+    - ja のところに 作業用ブランチを置いて、ビルド周りなどがうまくいくか試す
+  - [ ] origin/main をfork元に引き上げ
+  - [ ] pageの動作確認
+  - [ ] 未翻訳箇所の確認
+   
+
+（以下2024/4/22以前の記載）
+
 - [x] 作業環境構築する。
 
   - [ ] やり残し：多言語対応＋デプロイをもともとの仕組みにのっとった形にする。
