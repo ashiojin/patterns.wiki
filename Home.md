@@ -15,8 +15,9 @@ https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.gith
 [mdbook-i18n-helpersのUSAGE](https://github.com/google/mdbook-i18n-helpers/blob/main/i18n-helpers/USAGE.md#creating-and-updating-translations) 参照
 - po/messages.pot を手で編集してはならない。mdbook を使って生成する。リポジトリにも入れない方が多分いい、が patterns は入ってる。
   - `mdbook build -d po`
-- po/messages.pot を更新後、po/ja.po にマージする。
-  - `msgmerge --update po/xx.po po/messages.pot`
+    - `po/xgettext/messages.po` が生成される。出力先を `po/messages.po` にしたいがよくわからんので放置中・・・
+- messages.pot を更新後、po/ja.po にマージする。
+  - `msgmerge --update po/xx.po po/xgettext/messages.pot`
 
 （以下2024/4/22以前の記載）
 
