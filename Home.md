@@ -4,7 +4,7 @@ https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.gith
 
 やること : 
 
-- [ ] fork元の更新に追いつく
+- [ ] fork元の更新に追いつく@2024/4/22
   - [ ] ja を fork元/main に rebase 、または ja に fork元/main を merge
     - ja のところに 作業用ブランチを置いて、ビルド周りなどがうまくいくか試す
   - [ ] origin/main をfork元に引き上げ
