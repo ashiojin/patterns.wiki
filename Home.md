@@ -1,4 +1,4 @@
-https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.github.io/patterns/)) を読むついでに翻訳中。再翻訳作業中@2024/4/22。下記デプロイ先は再翻訳 *前* のものです。
+https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.github.io/patterns/)) を読むついでに翻訳中。fork元更新に付き再度翻訳作業中@2024/4/22。下記デプロイ先は更新 *前* のものです。
 
 作業中のデプロイ先: https://ashiojin.github.io/patterns/ja/
 
