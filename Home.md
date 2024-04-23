@@ -28,7 +28,9 @@ https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.gith
 - poedit で `po/ja.po` を開く。
   - 未翻訳がたくさんあるはず（統計情報を確認）。未翻訳の箇所に対し、事前翻訳を実行する。
   - あとは要確認がなくなるまで頑張る。
-- （ビルド）
+- ビルド
+  - `MDBOOK_BOOK__LANGUAGE=ja mdbook build -d book/ja`
+    - `book/ja/html` に出力される。
 
 （以下2024/4/22以前の記載）
 
