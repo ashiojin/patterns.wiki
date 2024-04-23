@@ -17,7 +17,10 @@ https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.gith
   - [ ] origin/main をfork元に引き上げ
    
 作業メモ：
-[mdbook-i18n-helpersのUSAGE](https://github.com/google/mdbook-i18n-helpers/blob/main/i18n-helpers/USAGE.md#creating-and-updating-translations) 参照。久々に触ったらコマンド忘れてたので、`cargo make` に仕込んでしまうのもよいかもしれない。
+[mdbook-i18n-helpersのUSAGE](https://github.com/google/mdbook-i18n-helpers/blob/main/i18n-helpers/USAGE.md#creating-and-updating-translations) 参照。 ~~久々に触ったらコマンド忘れてたので、`cargo make` に仕込んでしまうのもよいかもしれない。~~
+`Makefile.toml` にタスク `build-ja` を作成した。これで ja のビルドができる（はず）。
+あと、pot ファイル生成＋po/ja.poへのマージを `merge-pot-to-ja` として作成した。
+上記タスクに `mdbook` 等々のインストールも記載したので、もしかしたら ci のスクリプトで使えるかもしれない。
 
 - ソースコードから potファイル(messages.pot) を生成する。この potファイルは 手で編集してはならない。mdbook を使って生成する。本当はリポジトリで管理すべきではないものと思われるが fork元 ではリポジトリに入ってる（この点は取り合えず無視）。
   - `mdbook build -d po`
