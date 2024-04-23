@@ -35,6 +35,10 @@ https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.gith
   - `MDBOOK_BOOK__LANGUAGE=ja mdbook build -d book/ja`
     - `book/ja/html` に出力される。
 
+
+
+***
+
 （以下2024/4/22以前の記載）
 
 - [x] 作業環境構築する。
