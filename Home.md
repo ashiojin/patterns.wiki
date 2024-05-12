@@ -39,7 +39,7 @@ https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.gith
 
 - LensとPrism
   - 前に訳したときよくわかんなかったところ。Haskellでの例を見て学んだ方がいいかもね。
-    [Prismって何？ @ Stackoverflow](https://stackoverflow.com/questions/50915526/what-are-prisms)
+    - [Prismって何？ @ Stackoverflow](https://stackoverflow.com/questions/50915526/what-are-prisms)
 
 
 ***
