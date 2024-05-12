@@ -1,6 +1,6 @@
 https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.github.io/patterns/)) を読むついでに翻訳中。fork元更新に付き再度翻訳作業中@2024/4/22。下記デプロイ先は更新 *前* のものです。
 
-作業中のデプロイ先: https://ashiojin.github.io/patterns/ja/
+デプロイ先: https://ashiojin.github.io/patterns/ja/
 
 やること : 
 
@@ -36,6 +36,10 @@ https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.gith
   - `MDBOOK_BOOK__LANGUAGE=ja mdbook build -d book/ja`
     - `book/ja/html` に出力される。
 
+
+- LensとPrism
+  - 前に訳したときよくわかんなかったところ。Haskellでの例を見て学んだ方がいいかもね。
+    [Prismって何？ @ Stackoverflow](https://stackoverflow.com/questions/50915526/what-are-prisms)
 
 
 ***
