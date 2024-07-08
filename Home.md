@@ -16,6 +16,8 @@ https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.gith
   - [ ] ja に反映？または page に複数ブランチからの出力を置けるように変更
   - [ ] pageの動作確認
   - [ ] origin/main をfork元に引き上げ
+  - [ ] 理解がアヤシイ箇所の読み直し
+    - [ ] 理解しきれてない箇所をどっかに記載
    
 作業メモ：
 [mdbook-i18n-helpersのUSAGE](https://github.com/google/mdbook-i18n-helpers/blob/main/i18n-helpers/USAGE.md#creating-and-updating-translations) 参照。 ~~久々に触ったらコマンド忘れてたので、`cargo make` に仕込んでしまうのもよいかもしれない。~~
