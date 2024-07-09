@@ -23,6 +23,7 @@ https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.gith
 - [ ] main 更新時にActionが実行される件の対応
   - フォーク元追跡のために main を動かすと、その際にActionが実行される。
   - Github Pages へのpublishは失敗（jaでないため）するとはいえ、できれば無効化したい・・・
+  - そもそもそんなことができるのかがよくわからない。mainに手を入れない方法あるのかな・・・
 
    
 作業メモ：
