@@ -20,6 +20,10 @@ https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.gith
   - [x] origin/main をfork元に引き上げ
 - [ ] 理解がアヤシイ箇所の読み直し
   - [ ] 理解しきれてない箇所をどっかに記載
+- [ ] main 更新時にActionが実行される件の対応
+  - フォーク元追跡のために main を動かすと、その際にActionが実行される。
+  - Github Pages へのpublishは失敗（jaでないため）するとはいえ、できれば無効化したい・・・
+
    
 作業メモ：
 [mdbook-i18n-helpersのUSAGE](https://github.com/google/mdbook-i18n-helpers/blob/main/i18n-helpers/USAGE.md#creating-and-updating-translations) 参照。 ~~久々に触ったらコマンド忘れてたので、`cargo make` に仕込んでしまうのもよいかもしれない。~~
