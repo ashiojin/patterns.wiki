@@ -4,7 +4,7 @@ https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.gith
 
 やること : 
 
-- [ ] fork元の更新に追いつく@2024/4/22
+- [x] fork元の更新に追いつく@2024/4/22
   - [x] ja を fork元/main に rebase 、または ja に fork元/main を merge
     - ja のところに 作業用ブランチを置いて、ビルド周りなどがうまくいくか試す
       - ja_update でお試し中 @ 2024/4/23 : rebase で進めてます
@@ -14,11 +14,12 @@ https://github.com/rust-unofficial/patterns ([book](https://rust-unofficial.gith
     - 要更新の箇所の多くは、 `\n` が消えたことによると思われる。とはいえ、文章が修正されていないとは言い切れないので、こつこつ確認するしか・・・
       - いまさらだけど、ひとつずつ cherry-pick しておけばこの辺バッと変換できたかもしれない・・・
   - [x] とりあえず翻訳通し
-  - [ ] ja に反映？または page に複数ブランチからの出力を置けるように変更
-  - [ ] pageの動作確認
-  - [ ] origin/main をfork元に引き上げ
-  - [ ] 理解がアヤシイ箇所の読み直し
-    - [ ] 理解しきれてない箇所をどっかに記載
+  - [x] ja に反映？または page に複数ブランチからの出力を置けるように変更
+    - マージしました
+  - [x] pageの動作確認
+  - [x] origin/main をfork元に引き上げ
+- [ ] 理解がアヤシイ箇所の読み直し
+  - [ ] 理解しきれてない箇所をどっかに記載
    
 作業メモ：
 [mdbook-i18n-helpersのUSAGE](https://github.com/google/mdbook-i18n-helpers/blob/main/i18n-helpers/USAGE.md#creating-and-updating-translations) 参照。 ~~久々に触ったらコマンド忘れてたので、`cargo make` に仕込んでしまうのもよいかもしれない。~~
